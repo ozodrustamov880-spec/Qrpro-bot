@@ -1,0 +1,6 @@
+{
+  "name": "QR Master Telegram Bot",
+  "description": "Professional o'zbek tilidagi QR Master Telegram boti va boshqaruv paneli: 8 xil QR turi, rang/shakl/logo sozlash, PNG/JPG/SVG eksport, QR skaner, tarix va admin statistika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
